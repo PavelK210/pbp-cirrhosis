@@ -1,0 +1,38 @@
+{
+  "model": "Стэкинг",
+  "file": "best_model.joblib",
+  "columns": [
+    "Age",
+    "Bilirubin",
+    "Cholesterol",
+    "Albumin",
+    "Copper",
+    "Alk_Phos",
+    "SGOT",
+    "Tryglicerides",
+    "Platelets",
+    "Prothrombin",
+    "Sex",
+    "Ascites",
+    "Hepatomegaly",
+    "Spiders",
+    "Edema",
+    "Stage"
+  ],
+  "positive_class": 1,
+  "event": [
+    "D",
+    "CL"
+  ],
+  "days": 730,
+  "scoring": "average_precision",
+  "cv_ap": 0.630464957501563,
+  "thresholds": {
+    "Стандартный 0.50": 0.5,
+    "Максимум F1 по OOF": 0.17206727035088865,
+    "OOF recall ≥ 80%": 0.0534135881475348
+  },
+  "scikit_learn": "1.6.1",
+  "catboost": "1.2.10",
+  "joblib": "1.6.0"
+}
