@@ -1,8 +1,12 @@
 .venv/
-venv/
-env/
+.vscode/
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
-.DS_Store
-Thumbs.db
+catboost_info/
+models/
+results/*
+!results/best_model.joblib
+!results/model_info.json
+!results/results_summary.csv
+!results/feature_importance.csv
