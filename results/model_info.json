@@ -1,5 +1,5 @@
 {
-  "model": "Стэкинг",
+  "model": "RandomForest",
   "file": "best_model.joblib",
   "columns": [
     "Age",
@@ -26,11 +26,12 @@
   ],
   "days": 730,
   "scoring": "average_precision",
-  "cv_ap": 0.6319995065979687,
+  "cv_ap": 0.6311448637378272,
   "thresholds": {
     "Стандартный 0.50": 0.5,
-    "Максимум F1 по OOF": 0.18420697898117722,
-    "OOF recall ≥ 80%": 0.04910176478277639
+    "Максимум F1 по OOF": 0.31488095238095243,
+    "OOF recall ≥ 80%": 0.1232456140350877,
+    "OOF recall ≥ 85%": 0.0887374686716792
   },
   "train_ranges": {
     "Age": [
