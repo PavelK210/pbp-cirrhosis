@@ -1,0 +1,14 @@
+# Python 3.13.5, проектное окружение для финального ноутбука
+numpy==2.2.6
+pandas==2.2.3
+scipy==1.15.3
+scikit-learn==1.6.1
+catboost==1.2.10
+joblib==1.6.0
+threadpoolctl==3.8.0
+matplotlib==3.10.3
+seaborn==0.13.2
+ipykernel==6.29.5
+nbformat==5.10.4
+nbclient==0.10.2
+nbconvert==7.16.6
