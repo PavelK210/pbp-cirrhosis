@@ -1,0 +1,372 @@
+﻿модель,признак,значение
+Логит · baseline,Bilirubin,0.16652923162780087
+Логит · baseline,Albumin,-0.2966699521674119
+Логит · baseline,Alk_Phos,0.10113621345258746
+Логит · baseline,SGOT,0.227587490434679
+Логит · baseline,Prothrombin,0.4845093167660781
+Логит · baseline,Age,0.2061636150185851
+Логит · baseline,Cholesterol,-0.1280563494979751
+Логит · baseline,Copper,0.11469524578558718
+Логит · baseline,Tryglicerides,-0.00019420919148053825
+Логит · baseline,Platelets,-0.21293567440246666
+Логит · baseline,Stage,0.24236565202480648
+Логит · baseline,Edema,0.31825373872581936
+Логит · baseline,Sex_M,0.13205574756075472
+Логит · baseline,Ascites_Y,0.19001927735281363
+Логит · baseline,Hepatomegaly_Y,0.3714244623090152
+Логит · baseline,Spiders_Y,0.10139207372777892
+Логит без весов,Bilirubin,0.15693014434418673
+Логит без весов,Albumin,-0.2794705508363758
+Логит без весов,Alk_Phos,0.06749699277899757
+Логит без весов,SGOT,0.1910493299288216
+Логит без весов,Prothrombin,0.4657462226802028
+Логит без весов,Age,0.1841553495999833
+Логит без весов,Cholesterol,-0.08611305074925657
+Логит без весов,Copper,0.11565949366102535
+Логит без весов,Tryglicerides,0.0
+Логит без весов,Platelets,-0.18978566279316178
+Логит без весов,Stage,0.20422589125261545
+Логит без весов,Edema,0.3191442495128106
+Логит без весов,Sex_M,0.10902597101288317
+Логит без весов,Ascites_Y,0.19416998157612544
+Логит без весов,Hepatomegaly_Y,0.31951999962149774
+Логит без весов,Spiders_Y,0.09024719984171058
+Логит L1,Bilirubin,0.15693014434418673
+Логит L1,Albumin,-0.2794705508363758
+Логит L1,Alk_Phos,0.06749699277899757
+Логит L1,SGOT,0.1910493299288216
+Логит L1,Prothrombin,0.4657462226802028
+Логит L1,Age,0.1841553495999833
+Логит L1,Cholesterol,-0.08611305074925657
+Логит L1,Copper,0.11565949366102535
+Логит L1,Tryglicerides,0.0
+Логит L1,Platelets,-0.18978566279316178
+Логит L1,Stage,0.20422589125261545
+Логит L1,Edema,0.3191442495128106
+Логит L1,Sex_M,0.10902597101288317
+Логит L1,Ascites_Y,0.19416998157612544
+Логит L1,Hepatomegaly_Y,0.31951999962149774
+Логит L1,Spiders_Y,0.09024719984171058
+Логит L2,Bilirubin,0.1511720242964415
+Логит L2,Albumin,-0.23139797282827607
+Логит L2,Alk_Phos,0.06546106224219969
+Логит L2,SGOT,0.16011201261905175
+Логит L2,Prothrombin,0.3708901085097823
+Логит L2,Age,0.15650279571182654
+Логит L2,Cholesterol,-0.10657825272301828
+Логит L2,Copper,0.1029161384268828
+Логит L2,Tryglicerides,0.0046230023717308945
+Логит L2,Platelets,-0.15270558782824023
+Логит L2,Stage,0.14654230929956102
+Логит L2,Edema,0.29725855809205715
+Логит L2,Sex_M,0.09384582935816058
+Логит L2,Ascites_Y,0.20103004938990285
+Логит L2,Hepatomegaly_Y,0.1893655346910881
+Логит L2,Spiders_Y,0.08250875900592564
+Логит balanced,Bilirubin,0.0752309311268317
+Логит balanced,Albumin,-0.06900924356545671
+Логит balanced,Alk_Phos,0.017409889048712313
+Логит balanced,SGOT,0.043005141524467806
+Логит balanced,Prothrombin,0.09535217145695321
+Логит balanced,Age,0.042059068480878314
+Логит balanced,Cholesterol,-0.005923526128568992
+Логит balanced,Copper,0.065276115094728
+Логит balanced,Tryglicerides,0.018544577994495107
+Логит balanced,Platelets,-0.04681578077544826
+Логит balanced,Stage,0.054104714553896566
+Логит balanced,Edema,0.11100704659838034
+Логит balanced,Sex_M,0.02567947124687066
+Логит balanced,Ascites_Y,0.1027787246011178
+Логит balanced,Hepatomegaly_Y,0.06060856603971491
+Логит balanced,Spiders_Y,0.06109086814142576
+Логит · 4 отношения,Bilirubin,0.0
+Логит · 4 отношения,Albumin,-0.24993041772300176
+Логит · 4 отношения,Alk_Phos,0.06867525136578091
+Логит · 4 отношения,SGOT,0.189700665827049
+Логит · 4 отношения,Prothrombin,0.43048727048203483
+Логит · 4 отношения,Bilirubin_Albumin_ratio,0.16951645962078055
+Логит · 4 отношения,Platelets_Prothrombin_ratio,-0.22850495332581092
+Логит · 4 отношения,SGOT_AlkPhos_ratio,0.0
+Логит · 4 отношения,Cholesterol_Tryglicerides_ratio,0.0
+Логит · 4 отношения,Age,0.18198067367185855
+Логит · 4 отношения,Cholesterol,-0.08621668578823373
+Логит · 4 отношения,Copper,0.11566293933015555
+Логит · 4 отношения,Tryglicerides,0.0
+Логит · 4 отношения,Platelets,0.0
+Логит · 4 отношения,Stage,0.20439080028155052
+Логит · 4 отношения,Edema,0.3174785855561493
+Логит · 4 отношения,Sex_M,0.10999744372613425
+Логит · 4 отношения,Ascites_Y,0.18860907581538275
+Логит · 4 отношения,Hepatomegaly_Y,0.3166841665813046
+Логит · 4 отношения,Spiders_Y,0.09113152615641462
+Логит · взаимодействие,Bilirubin,0.15650300714556833
+Логит · взаимодействие,Albumin,-0.2794777239737002
+Логит · взаимодействие,Alk_Phos,0.06750558595846784
+Логит · взаимодействие,SGOT,0.19107681592460224
+Логит · взаимодействие,Prothrombin,0.46576000181289046
+Логит · взаимодействие,Bilirubin_x_Hepatomegaly,0.0004729380225775378
+Логит · взаимодействие,Age,0.18415054215437335
+Логит · взаимодействие,Cholesterol,-0.08611823815779192
+Логит · взаимодействие,Copper,0.11566775283194841
+Логит · взаимодействие,Tryglicerides,0.0
+Логит · взаимодействие,Platelets,-0.18980370258631538
+Логит · взаимодействие,Stage,0.20423792064638746
+Логит · взаимодействие,Edema,0.3191590156219541
+Логит · взаимодействие,Sex_M,0.10903989622286972
+Логит · взаимодействие,Ascites_Y,0.19415851967021688
+Логит · взаимодействие,Hepatomegaly_Y,0.31933039852135486
+Логит · взаимодействие,Spiders_Y,0.09025248024791478
+Логит + Drug,Bilirubin,0.15693162613018324
+Логит + Drug,Albumin,-0.2794780724323871
+Логит + Drug,Alk_Phos,0.06749437710340861
+Логит + Drug,SGOT,0.19105729785783568
+Логит + Drug,Prothrombin,0.46574197232307785
+Логит + Drug,Age,0.1841488572348806
+Логит + Drug,Cholesterol,-0.0861104828618681
+Логит + Drug,Copper,0.11567600348528458
+Логит + Drug,Tryglicerides,0.0
+Логит + Drug,Platelets,-0.18977968853222976
+Логит + Drug,Stage,0.2042303835561159
+Логит + Drug,Edema,0.3191621541684769
+Логит + Drug,Sex_M,0.10902707995573176
+Логит + Drug,Ascites_Y,0.1941613900700448
+Логит + Drug,Hepatomegaly_Y,0.3194959306739819
+Логит + Drug,Spiders_Y,0.09023609383490269
+Логит + Drug,Drug_Placebo,0.0
+Полином · Elastic Net,Bilirubin,0.18325705030717065
+Полином · Elastic Net,Albumin,-0.10539566947928727
+Полином · Elastic Net,Alk_Phos,0.01609747073819538
+Полином · Elastic Net,SGOT,0.1846381229781676
+Полином · Elastic Net,Prothrombin,0.3492020511550895
+Полином · Elastic Net,Bilirubin_Albumin_ratio,0.1728058933249598
+Полином · Elastic Net,Platelets_Prothrombin_ratio,-0.15586035342202836
+Полином · Elastic Net,SGOT_AlkPhos_ratio,0.09599048905497866
+Полином · Elastic Net,Cholesterol_Tryglicerides_ratio,-0.038877827277724306
+Полином · Elastic Net,Age,0.1339102890317324
+Полином · Elastic Net,Cholesterol,-0.058513723660228015
+Полином · Elastic Net,Copper,0.16714841706691347
+Полином · Elastic Net,Tryglicerides,0.0039126769255937305
+Полином · Elastic Net,Platelets,-0.08492260644336136
+Полином · Elastic Net,Bilirubin^2,-0.027580875156120545
+Полином · Elastic Net,Bilirubin Albumin,-0.04337754452540324
+Полином · Elastic Net,Bilirubin Alk_Phos,0.0026329821550813252
+Полином · Elastic Net,Bilirubin SGOT,-0.060854801275737405
+Полином · Elastic Net,Bilirubin Prothrombin,-0.06769996226820807
+Полином · Elastic Net,Bilirubin Bilirubin_Albumin_ratio,-0.01748678259850402
+Полином · Elastic Net,Bilirubin Platelets_Prothrombin_ratio,-0.0120415439748577
+Полином · Elastic Net,Bilirubin SGOT_AlkPhos_ratio,0.008628473213608314
+Полином · Elastic Net,Bilirubin Cholesterol_Tryglicerides_ratio,-0.01679824927229906
+Полином · Elastic Net,Bilirubin Age,0.02323401117774307
+Полином · Elastic Net,Bilirubin Cholesterol,-0.01925961752253601
+Полином · Elastic Net,Bilirubin Copper,-0.004595969491104447
+Полином · Elastic Net,Bilirubin Tryglicerides,-0.015987987257467206
+Полином · Elastic Net,Bilirubin Platelets,0.026819524232572486
+Полином · Elastic Net,Albumin^2,0.08395887887147535
+Полином · Elastic Net,Albumin Alk_Phos,-0.00023586243626650018
+Полином · Elastic Net,Albumin SGOT,0.03777941998138366
+Полином · Elastic Net,Albumin Prothrombin,0.001525606190956371
+Полином · Elastic Net,Albumin Bilirubin_Albumin_ratio,-0.0235939724721266
+Полином · Elastic Net,Albumin Platelets_Prothrombin_ratio,0.036504124466612026
+Полином · Elastic Net,Albumin SGOT_AlkPhos_ratio,0.003299103392393122
+Полином · Elastic Net,Albumin Cholesterol_Tryglicerides_ratio,0.013826578918933968
+Полином · Elastic Net,Albumin Age,-0.08292943776656224
+Полином · Elastic Net,Albumin Cholesterol,0.02265313110798825
+Полином · Elastic Net,Albumin Copper,0.035324145384377004
+Полином · Elastic Net,Albumin Tryglicerides,-0.035361505390558066
+Полином · Elastic Net,Albumin Platelets,0.038669756392238776
+Полином · Elastic Net,Alk_Phos^2,-0.042707662771134615
+Полином · Elastic Net,Alk_Phos SGOT,0.03319300507939128
+Полином · Elastic Net,Alk_Phos Prothrombin,0.10773021759707374
+Полином · Elastic Net,Alk_Phos Bilirubin_Albumin_ratio,0.0034845656962698224
+Полином · Elastic Net,Alk_Phos Platelets_Prothrombin_ratio,-0.04169823591098577
+Полином · Elastic Net,Alk_Phos SGOT_AlkPhos_ratio,-0.020086433937410234
+Полином · Elastic Net,Alk_Phos Cholesterol_Tryglicerides_ratio,-0.005308408562455462
+Полином · Elastic Net,Alk_Phos Age,-0.009009022855095495
+Полином · Elastic Net,Alk_Phos Cholesterol,-0.02387005459557574
+Полином · Elastic Net,Alk_Phos Copper,-0.01018806362006402
+Полином · Elastic Net,Alk_Phos Tryglicerides,0.034021046404120334
+Полином · Elastic Net,Alk_Phos Platelets,-0.012961502895066375
+Полином · Elastic Net,SGOT^2,-0.025528794651038113
+Полином · Elastic Net,SGOT Prothrombin,0.06722744146060738
+Полином · Elastic Net,SGOT Bilirubin_Albumin_ratio,-0.060078563062660635
+Полином · Elastic Net,SGOT Platelets_Prothrombin_ratio,-0.0022400376791548086
+Полином · Elastic Net,SGOT SGOT_AlkPhos_ratio,-0.037103801466541554
+Полином · Elastic Net,SGOT Cholesterol_Tryglicerides_ratio,-0.001962993614125618
+Полином · Elastic Net,SGOT Age,-0.06668155040253532
+Полином · Elastic Net,SGOT Cholesterol,-0.05626548294338741
+Полином · Elastic Net,SGOT Copper,0.042729016111285434
+Полином · Elastic Net,SGOT Tryglicerides,-0.04445656259452791
+Полином · Elastic Net,SGOT Platelets,0.026561248409072414
+Полином · Elastic Net,Prothrombin^2,0.005315702990100291
+Полином · Elastic Net,Prothrombin Bilirubin_Albumin_ratio,-0.08116619246789498
+Полином · Elastic Net,Prothrombin Platelets_Prothrombin_ratio,0.015102850457176025
+Полином · Elastic Net,Prothrombin SGOT_AlkPhos_ratio,0.002546314507532079
+Полином · Elastic Net,Prothrombin Cholesterol_Tryglicerides_ratio,-0.006450669104291435
+Полином · Elastic Net,Prothrombin Age,0.11487008255543191
+Полином · Elastic Net,Prothrombin Cholesterol,-0.0075527156098497625
+Полином · Elastic Net,Prothrombin Copper,0.053568884504405175
+Полином · Elastic Net,Prothrombin Tryglicerides,0.022664485043401177
+Полином · Elastic Net,Prothrombin Platelets,0.03404484803074982
+Полином · Elastic Net,Bilirubin_Albumin_ratio^2,-0.0157828592862069
+Полином · Elastic Net,Bilirubin_Albumin_ratio Platelets_Prothrombin_ratio,0.011895251042618613
+Полином · Elastic Net,Bilirubin_Albumin_ratio SGOT_AlkPhos_ratio,0.02233374303568671
+Полином · Elastic Net,Bilirubin_Albumin_ratio Cholesterol_Tryglicerides_ratio,-0.004818348704758908
+Полином · Elastic Net,Bilirubin_Albumin_ratio Age,0.055660370614555185
+Полином · Elastic Net,Bilirubin_Albumin_ratio Cholesterol,-0.002611178213383637
+Полином · Elastic Net,Bilirubin_Albumin_ratio Copper,-0.0349968744214406
+Полином · Elastic Net,Bilirubin_Albumin_ratio Tryglicerides,-0.01268215268579872
+Полином · Elastic Net,Bilirubin_Albumin_ratio Platelets,0.044235749947003994
+Полином · Elastic Net,Platelets_Prothrombin_ratio^2,0.023533575353648552
+Полином · Elastic Net,Platelets_Prothrombin_ratio SGOT_AlkPhos_ratio,0.03374983461143784
+Полином · Elastic Net,Platelets_Prothrombin_ratio Cholesterol_Tryglicerides_ratio,0.00808136800838195
+Полином · Elastic Net,Platelets_Prothrombin_ratio Age,-0.05631734459706798
+Полином · Elastic Net,Platelets_Prothrombin_ratio Cholesterol,-0.010111861524980406
+Полином · Elastic Net,Platelets_Prothrombin_ratio Copper,-0.010720021380184568
+Полином · Elastic Net,Platelets_Prothrombin_ratio Tryglicerides,0.014494776375313921
+Полином · Elastic Net,Platelets_Prothrombin_ratio Platelets,0.05395566022799881
+Полином · Elastic Net,SGOT_AlkPhos_ratio^2,0.02712472372430553
+Полином · Elastic Net,SGOT_AlkPhos_ratio Cholesterol_Tryglicerides_ratio,-0.020077983113386145
+Полином · Elastic Net,SGOT_AlkPhos_ratio Age,-0.06757516288954803
+Полином · Elastic Net,SGOT_AlkPhos_ratio Cholesterol,0.02629753608802396
+Полином · Elastic Net,SGOT_AlkPhos_ratio Copper,-0.017316119085241888
+Полином · Elastic Net,SGOT_AlkPhos_ratio Tryglicerides,0.03942409389100925
+Полином · Elastic Net,SGOT_AlkPhos_ratio Platelets,0.026869427831305033
+Полином · Elastic Net,Cholesterol_Tryglicerides_ratio^2,0.040027815274807955
+Полином · Elastic Net,Cholesterol_Tryglicerides_ratio Age,0.07444358811037306
+Полином · Elastic Net,Cholesterol_Tryglicerides_ratio Cholesterol,0.030022519706767076
+Полином · Elastic Net,Cholesterol_Tryglicerides_ratio Copper,-0.039513015476781516
+Полином · Elastic Net,Cholesterol_Tryglicerides_ratio Tryglicerides,-0.0400813317392307
+Полином · Elastic Net,Cholesterol_Tryglicerides_ratio Platelets,-0.0021992656967298615
+Полином · Elastic Net,Age^2,-0.19548047233123061
+Полином · Elastic Net,Age Cholesterol,-0.005972239159193962
+Полином · Elastic Net,Age Copper,-0.09062832088710815
+Полином · Elastic Net,Age Tryglicerides,0.02149968226236482
+Полином · Elastic Net,Age Platelets,-0.05002862619836415
+Полином · Elastic Net,Cholesterol^2,0.01961816915060457
+Полином · Elastic Net,Cholesterol Copper,0.047951154838480295
+Полином · Elastic Net,Cholesterol Tryglicerides,0.037692945745914676
+Полином · Elastic Net,Cholesterol Platelets,-0.005022268910472073
+Полином · Elastic Net,Copper^2,-0.00948008924177261
+Полином · Elastic Net,Copper Tryglicerides,-0.0055313915501105535
+Полином · Elastic Net,Copper Platelets,0.012846680533691642
+Полином · Elastic Net,Tryglicerides^2,-0.039626426463423084
+Полином · Elastic Net,Tryglicerides Platelets,0.047995506886604596
+Полином · Elastic Net,Platelets^2,0.09188139506103639
+Полином · Elastic Net,Stage,0.1650750568753385
+Полином · Elastic Net,Edema,0.27323584430816894
+Полином · Elastic Net,Sex_M,0.14567310501803646
+Полином · Elastic Net,Ascites_Y,0.1949361051078399
+Полином · Elastic Net,Hepatomegaly_Y,0.22524012532540755
+Полином · Elastic Net,Spiders_Y,0.12175970961897524
+DecisionTree,Bilirubin,0.028142094457058512
+DecisionTree,Albumin,0.03994975483078524
+DecisionTree,Alk_Phos,0.005203276541024369
+DecisionTree,SGOT,0.00914980516646426
+DecisionTree,Prothrombin,0.12948991822224196
+DecisionTree,Age,0.0703934565055922
+DecisionTree,Cholesterol,0.0360150993409185
+DecisionTree,Copper,0.0001319938342617196
+DecisionTree,Tryglicerides,0.012353715136780625
+DecisionTree,Platelets,0.03512884320769851
+DecisionTree,Stage,0.0018622738773290332
+DecisionTree,Edema,0.05408639755452189
+DecisionTree,Sex_M,0.0
+DecisionTree,Ascites_Y,0.5652911045608985
+DecisionTree,Hepatomegaly_Y,0.003462951085007152
+DecisionTree,Spiders_Y,0.009339315679417587
+RandomForest,Bilirubin,0.08183428836737594
+RandomForest,Albumin,0.09948863042018634
+RandomForest,Alk_Phos,0.05715490121203141
+RandomForest,SGOT,0.0562566574750745
+RandomForest,Prothrombin,0.09382665863229782
+RandomForest,Age,0.0745167550920718
+RandomForest,Cholesterol,0.06610915289307467
+RandomForest,Copper,0.0723278560393085
+RandomForest,Tryglicerides,0.05483778364858644
+RandomForest,Platelets,0.07685122918115832
+RandomForest,Stage,0.01634283428246607
+RandomForest,Edema,0.10143913967605506
+RandomForest,Sex_M,0.007050218078535007
+RandomForest,Ascites_Y,0.11541688285819555
+RandomForest,Hepatomegaly_Y,0.008403742771600331
+RandomForest,Spiders_Y,0.018143269371982285
+CatBoost,Age,8.326319789894582
+CatBoost,Bilirubin,8.776452088370508
+CatBoost,Cholesterol,5.460136164610507
+CatBoost,Albumin,6.016086481427827
+CatBoost,Copper,6.808823093928456
+CatBoost,Alk_Phos,4.472311103678249
+CatBoost,SGOT,6.174998096801446
+CatBoost,Tryglicerides,3.531522721116025
+CatBoost,Platelets,6.819747327441675
+CatBoost,Prothrombin,16.06963184315319
+CatBoost,Sex,2.13885874522323
+CatBoost,Ascites,11.392285643538052
+CatBoost,Hepatomegaly,5.342607699440428
+CatBoost,Spiders,3.9973269641755
+CatBoost,Edema,4.672892237200321
+CatBoost,Stage,0.0
+Стекинг,LR,0.41831352007376726
+Стекинг,RF,5.029811133737216
+Стекинг,HistGB,2.6274182980964493
+Стекинг + признаки,LR,-3.604261306615396
+Стекинг + признаки,RF,3.278124715765159
+Стекинг + признаки,HistGB,1.9783601639005224
+Стекинг + признаки,Age,0.16949341124944511
+Стекинг + признаки,Bilirubin,0.10370365868516396
+Стекинг + признаки,Cholesterol,-0.07461109660135293
+Стекинг + признаки,Albumin,-0.2109103705469569
+Стекинг + признаки,Copper,0.12655130983620588
+Стекинг + признаки,Alk_Phos,0.0672639859419369
+Стекинг + признаки,SGOT,0.21712899571873162
+Стекинг + признаки,Tryglicerides,0.0027709762115419026
+Стекинг + признаки,Platelets,-0.13077851777455163
+Стекинг + признаки,Prothrombin,0.45484452647710844
+Стекинг + признаки,Sex_M,0.6897272049551616
+Стекинг + признаки,Ascites_Y,0.6946001753334335
+Стекинг + признаки,Hepatomegaly_Y,0.7693802214412313
+Стекинг + признаки,Spiders_Y,0.29067673035094693
+Стекинг + признаки,Stage,0.22393827876894998
+Стекинг + признаки,Edema,0.2864969261663745
+Логит L2 · взаимная информация,Bilirubin,0.1517305206293795
+Логит L2 · взаимная информация,Albumin,-0.27579281391607197
+Логит L2 · взаимная информация,Alk_Phos,0.08346417861506915
+Логит L2 · взаимная информация,SGOT,0.20554418937194202
+Логит L2 · взаимная информация,Prothrombin,0.45405977235953215
+Логит L2 · взаимная информация,Age,0.20535516810419102
+Логит L2 · взаимная информация,Cholesterol,-0.12572754310973408
+Логит L2 · взаимная информация,Copper,0.14194856055738259
+Логит L2 · взаимная информация,Tryglicerides,0.0022267773592249316
+Логит L2 · взаимная информация,Platelets,-0.19966406518955107
+Логит L2 · взаимная информация,Stage,0.2049683348723607
+Логит L2 · взаимная информация,Edema,0.3168860416000052
+Логит L2 · взаимная информация,Ascites_Y,0.19377312296252977
+Логит L2 · взаимная информация,Hepatomegaly_Y,0.30013742866033843
+Логит L2 · RFE,Bilirubin,0.1610419105456865
+Логит L2 · RFE,Albumin,-0.27161118774763693
+Логит L2 · RFE,Alk_Phos,0.08661696096836467
+Логит L2 · RFE,SGOT,0.2008061197478027
+Логит L2 · RFE,Prothrombin,0.44033274278094403
+Логит L2 · RFE,Age,0.18683290556120302
+Логит L2 · RFE,Cholesterol,-0.12009413421436628
+Логит L2 · RFE,Copper,0.11081293556795486
+Логит L2 · RFE,Platelets,-0.18840631900049143
+Логит L2 · RFE,Stage,0.1999960155304504
+Логит L2 · RFE,Edema,0.31075549189084234
+Логит L2 · RFE,Sex_M,0.11657447748298014
+Логит L2 · RFE,Ascites_Y,0.1942613961726905
+Логит L2 · RFE,Hepatomegaly_Y,0.28538534191101944
+Логит L2 · RFE,Spiders_Y,0.09371785506489431
+RandomForest · отбор,Bilirubin,0.10097214376597737
+RandomForest · отбор,Albumin,0.10929140876703554
+RandomForest · отбор,SGOT,0.06082990694275085
+RandomForest · отбор,Prothrombin,0.10452853444119954
+RandomForest · отбор,Age,0.0809437169674885
+RandomForest · отбор,Cholesterol,0.0746012557950049
+RandomForest · отбор,Copper,0.08767215029238817
+RandomForest · отбор,Tryglicerides,0.06119037399425892
+RandomForest · отбор,Platelets,0.08445098937833778
+RandomForest · отбор,Edema,0.10714792141801588
+RandomForest · отбор,Ascites_Y,0.09669192960620458
+RandomForest · отбор,Hepatomegaly_Y,0.012040973712633551
+RandomForest · отбор,Spiders_Y,0.01963869491870448

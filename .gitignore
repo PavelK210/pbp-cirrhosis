@@ -10,3 +10,17 @@ results/*
 !results/model_info.json
 !results/results_summary.csv
 !results/feature_importance.csv
+!results/cv_folds.csv
+!results/inner_scores.csv
+!results/tuning_gain.csv
+!results/feature_selection.csv
+!results/embedded.csv
+!results/permutation_importance.csv
+!results/high_recall.csv
+!results/oof_errors.csv
+!results/thresholds.csv
+!results/review_costs.csv
+!results/cost_scenarios.csv
+!results/cost_sensitivity.csv
+!results/bootstrap.csv
+!results/cost_by_model.csv
